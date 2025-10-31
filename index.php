@@ -19,7 +19,6 @@ $_SESSION["cedula"] = 12345;
     echo $_SESSION["cedula"];
     ?>
     <a href="public/form.php">Form</a>
-    <a href="public/selecionar_radicado.php">Seleccionar radicado</a>
 </body>
 
 </html>

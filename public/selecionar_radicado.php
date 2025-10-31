@@ -15,7 +15,6 @@ require_once '../src/db.php';
 </head>
 
 <body>
-    <!-- Elemento select de radicados -->
     <form action="form.php" method="POST">
 
 
